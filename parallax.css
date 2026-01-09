@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#wrapper{
+    height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    perspective: 10px;
+   
+    /* enables working on 3-D  */
+}
+
+.container{
+    position: relative;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform-style: preserve-3d;
+    /* enables 3-d working */
+    z-index:-1;
+    /* used for layering */
+}
+
+.background{
+    transform:translateZ(-40px) scale(5.2) ;
+}
+.foreground{
+    transform: translateZ(-15px) scale(2.5);
+}
+
+.background, .foreground{
+position: absolute;
+height: 100%;
+width: 100%;
+z-index:-1;
+object-fit: cover;
+/* stretches the image to make it look good on desktop and
+maintain ratio */
+}
+
+h1{
+    position: absolute;
+    top: 5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    letter-spacing: 4px;
+    font-size:8rem;
+    text-shadow: 1px 3px 10px rgba(46, 148, 188, 0.3);
+}
+h2{
+    position: relative;
+    left: 10%;
+}
+
+
+section{
+    background-color: rgb(45,45,45);
+    color: white;
+    padding: 5rem 0;
+}
+
+.secheading{
+   font-size: 5rem;
+    padding: 5rem 0;
+}
+
+.text{
+    font-size: 1.5rem;
+    padding: 0 10rem;
+    margin: 5rem 0;
+}
+
+.bg{
+    position: relative;
+    width: 100%;
+    /* if background attachment fixed then the image will remain there */
+   background-attachment: fixed;
+   height: 500px;
+   background-size: cover;
+   background-position: center;
+}
+
+.places{
+    font-size: 4rem;
+    color: black;
+    background-color: white;
+    border-radius: 2%;
+    position: absolute;
+    top: 20%;
+    left: 40%;
+    padding: 0.5rem 2.5rem;
+
+
+}
+
+/* why not image tab why? background tag?
+because we will need to fix that image but the background
+is already fixed in back */
+.bg1{
+    background-image: url(manali.jpg);
+}
+
+.bg2{
+    background-image: url(Rishikesh.jpg);
+}
+
+.bg3{
+    background-image: url(jaipur.JPG);
+}
+.bg4{
+    background-image: url(nainital.jpg);
+}
+.bg5{
+    background-image: url(mussoorie.jpg);
+}
